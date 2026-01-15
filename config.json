@@ -1,0 +1,11 @@
+{
+    "cloud": {"ip": "localhost", "port": 6000},
+    "core_nodes": [
+        {"name": "Core_A", "ip": "localhost", "port": 5001},
+        {"name": "Core_B", "ip": "localhost", "port": 5002}
+    ],
+    "edge_nodes": [
+        {"name": "Edge_Juja", "ip": "localhost", "port": 8001},
+        {"name": "Edge_Westlands", "ip": "localhost", "port": 8002}
+    ]
+}
